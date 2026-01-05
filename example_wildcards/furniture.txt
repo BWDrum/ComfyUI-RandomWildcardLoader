@@ -1,0 +1,15 @@
+sofa
+armchair
+ottoman
+dining table
+coffee table
+bookshelf
+desk
+bed
+nightstand
+dresser
+wardrobe
+rocking chair
+bench
+stool
+recliner

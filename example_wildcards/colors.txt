@@ -1,0 +1,15 @@
+red
+blue
+green
+yellow
+purple
+orange
+pink
+cyan
+magenta
+turquoise
+gold
+silver
+crimson
+navy
+forest green
