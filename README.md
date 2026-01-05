@@ -13,6 +13,10 @@ A powerful ComfyUI custom node for dynamically loading and combining wildcard pr
 - **Nested Folder Control** - Choose between all levels or top-level only scanning
 - **Seed Control** - Reproducible results with seed-based randomization
 
+<p align="center">
+  <img src="images/RandonNodeLoader.png" alt="Node Screenshot" width="600">
+</p>
+
 ## Installation
 
 ### Manual Installation
