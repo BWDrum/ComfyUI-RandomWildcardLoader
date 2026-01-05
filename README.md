@@ -14,7 +14,7 @@ A powerful ComfyUI custom node for dynamically loading and combining wildcard pr
 - **Seed Control** - Reproducible results with seed-based randomization
 
 <p align="center">
-  <img src="images/RandonNodeLoader.png" alt="Node Screenshot" width="600">
+  <img src="images/RandomNodeLoader.png" alt="Node Screenshot" width="600">
 </p>
 
 ## Installation
