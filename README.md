@@ -27,7 +27,7 @@ git clone https://github.com/BWDrum/ComfyUI-RandomWildcardLoader.git
 Restart ComfyUI after installation.
 
 ### ComfyUI Manager
-Search for "Random Wildcard Loader" in ComfyUI Manager (coming soon).
+Search for "Random Wildcard Loader" in ComfyUI Manager.
 
 ## Nodes Included
 
